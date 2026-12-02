@@ -1,6 +1,16 @@
 # Rosiane Jorgeto — Fisioterapia e Acupuntura
 
-Site institucional em React, TypeScript e Vite. A arquitetura visual e os componentes foram migrados do projeto de referência `henriquefelix8920/fisioterapeuta`, com adaptação da paleta, da marca e do conteúdo para Rosiane Jorgeto.
+Site institucional em React, TypeScript e Vite. A arquitetura visual e os componentes foram migrados do projeto de referência `henriquefelix8920/fisioterapeuta`, com adaptação da marca, da identidade visual e do conteúdo para Rosiane Jorgeto.
+
+## Identidade visual
+
+A paleta **Tropical Energético** é aplicada em todo o sistema visual:
+
+- **60% — Branco-gelo:** `#F8F9FA`, como base dos fundos e superfícies.
+- **30% — Verde-esmeralda vibrante:** `#00B894`, para marca, elementos de interface e áreas de cor.
+- **10% — Laranja-tangerina:** `#FF6B35`, para chamadas, detalhes e acentos.
+
+Tons auxiliares derivados são usados apenas para contraste, legibilidade, bordas e profundidade. A paleta está sincronizada entre CSS, cena 3D, logotipo, favicon e cor da interface do navegador.
 
 ## O que foi preservado da referência
 
@@ -50,4 +60,4 @@ O Vite está configurado com caminhos relativos (`base: "./"`) para suportar hos
 
 ## Observações
 
-A paleta continua sendo a proposta provisória do projeto atual (`#F3F0E8`, `#174B46`, `#D47B5F`). O perfil do Instagram e os dados comerciais que ainda precisam de confirmação permanecem descritos em `docs/PENDENCIAS-E-CONTEUDO.md`.
+O perfil do Instagram e os dados comerciais que ainda precisam de confirmação permanecem descritos em `docs/PENDENCIAS-E-CONTEUDO.md`.
