@@ -5,7 +5,7 @@ Site institucional estático, em português brasileiro, para apresentar a atuaç
 ## Estrutura
 
 - `index.html`: conteúdo, metadados SEO e dados estruturados do negócio.
-- `styles.css`: identidade visual responsiva, componentes e transições de profundidade.
+- `styles.css` e `motion-overrides.css`: identidade visual responsiva, componentes e transições de profundidade.
 - `script.js`: menu mobile, revelações no scroll e cenas sincronizadas à rolagem.
 - `favicon.svg`: monograma vetorial original.
 - `docs/`: estratégia, design system, motion, procedência e auditoria.
@@ -24,7 +24,7 @@ python3 -m http.server 4173
 
 Acesse http://localhost:4173.
 
-Também é possível abrir `index.html` diretamente, mas um servidor local reproduz melhor o comportamento de navegação por caminhos absolutos.
+Também é possível abrir `index.html` diretamente, mas um servidor local reproduz melhor a navegação e o carregamento dos arquivos relativos.
 
 ## Publicação
 
