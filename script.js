@@ -11,25 +11,17 @@
       menuButton.setAttribute("aria-expanded", "false");
       navigation.classList.remove("is-open");
     };
-
     menuButton.addEventListener("click", () => {
       const isOpen = menuButton.getAttribute("aria-expanded") === "true";
       menuButton.setAttribute("aria-expanded", String(!isOpen));
       navigation.classList.toggle("is-open", !isOpen);
     });
-
-    navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", closeMenu);
-    });
-
+    navigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") closeMenu();
     });
-
     document.addEventListener("click", (event) => {
-      if (!navigation.contains(event.target) && !menuButton.contains(event.target)) {
-        closeMenu();
-      }
+      if (!navigation.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
     });
   }
 
@@ -48,7 +40,6 @@
         }
       });
     }, { threshold: 0.14, rootMargin: "0px 0px -5% 0px" });
-
     revealItems.forEach((item) => revealObserver.observe(item));
   }
 
@@ -72,11 +63,7 @@
     frameRequested = false;
     if (reducedMotion.matches) {
       panels.forEach((panel) => {
-        panel.style.removeProperty("--depth-y");
-        panel.style.removeProperty("--depth-z");
-        panel.style.removeProperty("--depth-scale");
-        panel.style.removeProperty("--depth-rotate");
-        panel.style.removeProperty("--depth-opacity");
+        ["--depth-y", "--depth-z", "--depth-scale", "--depth-rotate", "--depth-opacity"].forEach((property) => panel.style.removeProperty(property));
         panel.style.zIndex = "";
       });
       parallaxItems.forEach((item) => item.style.setProperty("--parallax-y", "0px"));
@@ -89,21 +76,17 @@
     const isMobile = window.matchMedia("(max-width: 760px)").matches;
 
     panels.forEach((panel) => {
-      const top = documentTop(panel);
-      const center = top + panel.offsetHeight * 0.5;
+      const center = documentTop(panel) + panel.offsetHeight * 0.5;
       const progress = clamp(1 - Math.abs(center - viewportCenter) / (viewportHeight * 0.9), 0, 1);
       const mode = panel.dataset.panel;
 
       if (isMobile) {
-        if (mode === "approach") {
-          panel.style.setProperty("--depth-scale", String(0.985 + progress * 0.015));
-          panel.style.setProperty("--depth-y", String((1 - progress) * 8) + "px");
-          panel.style.setProperty("--depth-opacity", String(0.93 + progress * 0.07));
-        } else {
-          panel.style.setProperty("--depth-scale", String(0.99 + progress * 0.01));
-          panel.style.setProperty("--depth-y", String((1 - progress) * -18) + "px");
-          panel.style.setProperty("--depth-opacity", String(0.94 + progress * 0.06));
-        }
+        const scale = mode === "approach" ? 0.985 + progress * 0.015 : 0.99 + progress * 0.01;
+        const y = mode === "approach" ? (1 - progress) * 8 : (1 - progress) * -18;
+        const opacity = mode === "approach" ? 0.93 + progress * 0.07 : 0.94 + progress * 0.06;
+        panel.style.setProperty("--depth-scale", String(scale));
+        panel.style.setProperty("--depth-y", y + "px");
+        panel.style.setProperty("--depth-opacity", String(opacity));
         panel.style.setProperty("--depth-z", "0px");
         panel.style.setProperty("--depth-rotate", "0deg");
       } else if (mode === "approach") {
@@ -150,8 +133,6 @@
     window.addEventListener("resize", requestSceneUpdate, { passive: true });
     window.addEventListener("load", requestSceneUpdate, { once: true });
     updateScrollScenes();
-  } else {
-    revealItems.forEach((item) => item.classList.add("is-visible"));
   }
 
   if (typeof reducedMotion.addEventListener === "function") {
@@ -161,7 +142,8 @@
         revealItems.forEach((item) => item.classList.add("is-visible"));
       } else {
         root.classList.add("motion-ready");
-        revealItems.forEach((item) => item.classList.remove("is-visible"));
+        // Preserve content visibility when a user switches motion preference mid-session.
+        revealItems.forEach((item) => item.classList.add("is-visible"));
         requestSceneUpdate();
       }
     });
