@@ -2,17 +2,17 @@
 
 ## Base de referência
 
-A estrutura de interface e a linguagem visual foram adaptadas do repositório privado `henriquefelix8920/fisioterapeuta`. A adaptação preserva os padrões de layout, seções e componentes da referência, mas mantém o conteúdo, a profissional, os serviços e os dados comerciais do projeto Rosiane Jorgeto.
+A estrutura de interface e a linguagem visual foram adaptadas do repositório de referência `henriquefelix8920/fisioterapeuta`. A adaptação preserva os padrões de layout, seções e componentes, mantendo o conteúdo, a profissional, os serviços e os dados comerciais do projeto Rosiane Jorgeto.
 
-## Paleta
+## Paleta — Tropical Energético
 
-| Papel | HEX | Função |
-|---|---|---|
-| Dominante | `#F3F0E8` | Fundo claro e superfícies principais |
-| Secundária | `#174B46` | Estrutura, cabeçalho, painéis escuros e títulos |
-| Destaque | `#D47B5F` | CTAs, detalhes, ícones de ênfase e estados ativos |
+| Proporção | Papel | HEX | Aplicação |
+|---|---|---|---|
+| 60% | Dominante — branco-gelo | `#F8F9FA` | Fundos, superfícies principais e áreas de respiro |
+| 30% | Secundária — verde-esmeralda vibrante | `#00B894` | Elementos de marca, painéis, componentes e estados ativos |
+| 10% | Destaque — laranja-tangerina | `#FF6B35` | CTAs, detalhes, ícones de ênfase e pequenos acentos |
 
-Tons auxiliares são derivados dessas cores: creme claro, verde suave, verde profundo e terracota claro. A paleta continua provisória até confirmação da responsável.
+Tons auxiliares são derivados da esmeralda e da tangerina para bordas, camadas, texto e estados de interação. O branco-gelo permanece como base dominante; os tons escuros auxiliares são usados para legibilidade e contraste.
 
 ## Tipografia
 
