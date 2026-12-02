@@ -20,13 +20,13 @@ export const navItems = [
 export const heroCards = [
   {
     icon: "heart",
-    title: "Escuta individual",
-    text: "Uma conversa para compreender sua história, sua rotina e o que você busca no atendimento.",
+    title: "Fisioterapia",
+    text: "Atendimento orientado pela avaliação e pelas necessidades de cada pessoa.",
   },
   {
     icon: "activity",
-    title: "Fisioterapia e acupuntura",
-    text: "Duas modalidades de cuidado, consideradas conforme suas necessidades e a avaliação profissional.",
+    title: "Acupuntura",
+    text: "Uma modalidade de atendimento considerada conforme o histórico e a avaliação individual.",
   },
   {
     icon: "map",
@@ -55,14 +55,14 @@ export const services = [
     icon: "activity",
     title: "Fisioterapia",
     description:
-      "Atendimento voltado à função, à mobilidade e à recuperação. As condutas são definidas a partir da avaliação e das necessidades apresentadas.",
+      "Atendimento em fisioterapia definido a partir da avaliação individual e das necessidades apresentadas, considerando função e mobilidade.",
     result: "Converse para esclarecer dúvidas sobre esta modalidade.",
   },
   {
     icon: "sparkles",
     title: "Acupuntura",
     description:
-      "Uma abordagem terapêutica que pode ser considerada conforme seu histórico, suas necessidades e a avaliação profissional.",
+      "Atendimento em acupuntura considerado conforme o histórico, as necessidades apresentadas e a avaliação profissional.",
     result: "Converse para esclarecer dúvidas sobre esta modalidade.",
   },
 ];
@@ -133,9 +133,9 @@ export const faqs = [
 export const copy = {
   headerCta: "Ligar",
   heroEyebrow: "Fisioterapia e acupuntura · Veleiros, São Paulo",
-  heroTitle: "Seu cuidado começa com atenção. Seu movimento, com novas possibilidades.",
+  heroTitle: "Fisioterapia e acupuntura. Cuidado atento ao seu movimento.",
   heroSubtitle:
-    "Na Rosiane Jorgeto, o primeiro passo é ouvir você. A conversa e a avaliação ajudam a compreender suas necessidades e a orientar os próximos passos.",
+    "Atendimento em fisioterapia e acupuntura, com escuta e avaliação individual para compreender suas necessidades e conversar sobre as condutas possíveis.",
   heroPrimaryCta: "Ligar para conversar",
   heroSecondaryCta: "Conheça os atendimentos",
   heroVisualCaption: "ESCUTA · AVALIAÇÃO · CUIDADO",
@@ -145,7 +145,7 @@ export const copy = {
   careEyebrow: "Um cuidado que começa por ouvir",
   careTitle: "Antes de definir o caminho, é importante conhecer você.",
   careLead:
-    "Cada pessoa chega com uma história, uma rotina e expectativas próprias. Por isso, o cuidado começa com escuta e avaliação individual.",
+    "Na fisioterapia e na acupuntura, cada atendimento começa pela compreensão do histórico, das necessidades e dos objetivos de cada pessoa.",
   careBody:
     "Esse olhar ajuda a compreender o que você está vivendo, esclarecer dúvidas e conversar sobre as possibilidades de acompanhamento. As decisões são orientadas pela avaliação profissional, sem soluções iguais para todos.",
   careCta: "Conversar sobre atendimento",
@@ -165,12 +165,12 @@ export const copy = {
   aboutLead:
     "Não existem duas rotinas iguais — e as necessidades de cada pessoa também são diferentes.",
   aboutBody:
-    "O objetivo é compreender o que motivou sua busca, ouvir suas prioridades e explicar com clareza as possibilidades de cuidado. A avaliação profissional orienta a conversa sobre os próximos passos.",
+    "Na fisioterapia e na acupuntura, a conversa e a avaliação ajudam a compreender suas necessidades. As possibilidades de atendimento são explicadas com clareza e definidas de acordo com cada caso.",
 
   methodEyebrow: "Como começar",
-  methodTitle: "Da primeira ligação aos próximos passos, com clareza.",
+  methodTitle: "Comece uma conversa sobre fisioterapia e acupuntura.",
   methodDescription:
-    "Um contato simples é o começo para tirar dúvidas, explicar o que você procura e entender as possibilidades de atendimento.",
+    "Entre em contato para saber mais sobre fisioterapia e acupuntura, tirar dúvidas e consultar a disponibilidade de horários.",
   methodCta: "Ligar para conversar",
   expectationsTitle: "Informações importantes antes de agendar.",
 
@@ -189,7 +189,7 @@ export const copy = {
   contactEyebrow: "Vamos conversar",
   contactTitle: "Conte o que você está procurando.",
   contactDescription:
-    "Ligue para saber mais sobre fisioterapia e acupuntura, esclarecer dúvidas e confirmar a disponibilidade de horários.",
+    "Entre em contato para conversar sobre fisioterapia e acupuntura, esclarecer dúvidas e confirmar a disponibilidade de horários.",
   contactPhoneCta: "Ligar para",
   contactResponse: "Atendimento por telefone para informações e agendamento.",
 
