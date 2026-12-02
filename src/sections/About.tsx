@@ -19,7 +19,7 @@ export function About() {
           <div className="about-orbital-card">
             <span className="orbit-ring ring-one" />
             <span className="orbit-ring ring-two" />
-            <div className="about-initials" aria-hidden="true">RJ</div>
+            <img className="about-portrait" src="/903916396_18184255315433153_8109289160930395253_n.jpg" alt="Rosiane Jorgeto" loading="lazy" />
             <div className="about-orbital-copy">
               <strong>Rosiane Jorgeto</strong>
               <span>Fisioterapia · Acupuntura</span>
