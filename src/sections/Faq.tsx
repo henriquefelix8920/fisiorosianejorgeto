@@ -7,12 +7,12 @@ export function Faq() {
     <section id="duvidas" className="faq-section section-panel panel-drop" data-panel="drop" aria-labelledby="faq-title">
       <div className="section-container faq-layout">
         <div className="faq-intro" data-reveal>
-          <p className="eyebrow">Antes de agendar</p>
+          <p className="eyebrow">{copy.faqEyebrow}</p>
           <SplitText as="h2" id="faq-title">{copy.faqTitle}</SplitText>
-          <p>Para informações sobre disponibilidade e detalhes do atendimento, entre em contato diretamente.</p>
+          <p>{copy.faqDescription}</p>
           <a className="button button-secondary" href={contact.phoneHref}>
             <Phone size={18} aria-hidden="true" />
-            Ligar para tirar dúvidas
+            {copy.faqCta}
           </a>
         </div>
 
