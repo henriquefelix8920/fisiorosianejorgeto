@@ -15,7 +15,7 @@ export function Method() {
           <p>{copy.methodDescription}</p>
           <a className="button button-primary" href={contact.phoneHref}>
             <Phone size={18} aria-hidden="true" />
-            Conversar sobre atendimento
+            {copy.methodCta}
           </a>
         </div>
 
@@ -38,7 +38,7 @@ export function Method() {
       <div className="section-container expectations-wrap" data-reveal>
         <div className="expectations-heading">
           <p className="eyebrow">Informações importantes</p>
-          <SplitText as="h3">Atendimento com clareza e responsabilidade.</SplitText>
+          <SplitText as="h3">{copy.expectationsTitle}</SplitText>
         </div>
         <div className="expectations-grid" data-stagger>
           {expectations.map((item, index) => (
