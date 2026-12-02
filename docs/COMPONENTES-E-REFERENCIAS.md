@@ -45,3 +45,13 @@ As páginas acima foram consultadas em 2 de dezembro de 2026. Os itens estão id
 ## Dependências
 
 Nenhuma dependência externa. Não há `package.json`, import de biblioteca visual, `@font-face`, iframe, widget externo ou script remoto.
+
+
+## Atualização de ícones — imagem selecionada
+
+- **Origem:** primeira imagem gerada nesta conversa e aprovada pelo usuário como “imagem 1”.
+- **Processamento:** 24 equipamentos recortados, organizados em sprite de 6 colunas por 4 linhas com transparência; exportação AVIF otimizada em `assets/fisio-icons.avif`.
+- **Uso:** hero (modelo de coluna), cards de fisioterapia (bola de exercício) e acupuntura (bolas de massagem), bloco de cuidado e ícones nas etapas de atendimento.
+- **CSS:** `physio-icons.css`, com classes por equipamento e posições na sprite.
+- **Origem/licença:** imagem original gerada sob solicitação do usuário nesta conversa; recortes e otimização são derivados dela.
+- **Catálogo:** sprite própria do projeto a partir de imagem autorizada nesta conversa; sem ícones externos ou biblioteca de ícones.

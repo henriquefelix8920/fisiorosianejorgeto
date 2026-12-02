@@ -72,3 +72,8 @@ Todos são implementados com HTML, CSS e SVG nativos, sem kit de UI ou bibliotec
 - Informações não dependem de hover.
 - `prefers-reduced-motion: reduce` elimina transformações contínuas e mantém conteúdo visível.
 - CTAs têm destino telefônico ou URL real; não existem botões sem ação.
+
+
+## Ícones de equipamentos
+
+Os ícones são recortes de 24 objetos da primeira prancha de equipamentos aprovada pelo usuário. Foram organizados em uma sprite AVIF transparente de 6 × 4 posições e aplicados via CSS `background-position`. Não foi usada uma família externa de ícones.

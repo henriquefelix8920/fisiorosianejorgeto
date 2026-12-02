@@ -1,0 +1,38 @@
+/* Sprite de 24 objetos recortados da imagem 1 aprovada pelo usuário. */
+.physio-icon {
+  --icon-col: 0;
+  --icon-row: 0;
+  display: block;
+  flex: none;
+  width: 110px;
+  height: 95px;
+  background-image: url("assets/fisio-icons.avif");
+  background-repeat: no-repeat;
+  background-size: 600% 400%;
+  background-position: calc(var(--icon-col) * 20%) calc(var(--icon-row) * 33.333333%);
+}
+.physio-icon--spine { --icon-col: 0; --icon-row: 0; }
+.physio-icon--exercise-ball { --icon-col: 1; --icon-row: 0; }
+.physio-icon--rolled-mat { --icon-col: 2; --icon-row: 0; }
+.physio-icon--dumbbells { --icon-col: 3; --icon-row: 0; }
+.physio-icon--resistance-loop { --icon-col: 4; --icon-row: 0; }
+.physio-icon--foam-roller { --icon-col: 5; --icon-row: 0; }
+.physio-icon--therapy-table { --icon-col: 0; --icon-row: 1; }
+.physio-icon--massage-gun { --icon-col: 1; --icon-row: 1; }
+.physio-icon--kinesiology-tape { --icon-col: 2; --icon-row: 1; }
+.physio-icon--reflex-hammer { --icon-col: 3; --icon-row: 1; }
+.physio-icon--balance-disc { --icon-col: 4; --icon-row: 1; }
+.physio-icon--knee-brace { --icon-col: 5; --icon-row: 1; }
+.physio-icon--balance-board { --icon-col: 0; --icon-row: 2; }
+.physio-icon--resistance-bands { --icon-col: 1; --icon-row: 2; }
+.physio-icon--ankle-weight { --icon-col: 2; --icon-row: 2; }
+.physio-icon--massage-balls { --icon-col: 3; --icon-row: 2; }
+.physio-icon--hot-cold-pack { --icon-col: 4; --icon-row: 2; }
+.physio-icon--therapy-gloves { --icon-col: 5; --icon-row: 2; }
+.physio-icon--walker { --icon-col: 0; --icon-row: 3; }
+.physio-icon--cones { --icon-col: 1; --icon-row: 3; }
+.physio-icon--pelvis-model { --icon-col: 2; --icon-row: 3; }
+.physio-icon--parallel-bars { --icon-col: 3; --icon-row: 3; }
+.physio-icon--pilates-ring { --icon-col: 4; --icon-row: 3; }
+.physio-icon--peanut-ball { --icon-col: 5; --icon-row: 3; }
+@media (prefers-reduced-motion: reduce) { .physio-icon { transform: none !important; } }

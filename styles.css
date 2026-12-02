@@ -466,3 +466,78 @@ h2 em { color: var(--brand-accent); }
   [data-parallax], [data-orbit] { transform: none !important; }
   .motion-ready [data-reveal] { opacity: 1 !important; transform: none !important; }
 }
+
+
+/* Ícones fotográficos de equipamentos, derivados da prancha selecionada. */
+.section-kicker { flex-direction: row; align-items: center; }
+.hero-art .art-core {
+  width: min(64%, 315px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: rotateY(-9deg) rotateX(5deg) translateZ(25px);
+}
+.hero-art .physio-icon { width: 155px; height: 134px; }
+.care-object {
+  position: relative;
+  width: 210px;
+  min-height: 170px;
+  margin: 28px auto 0;
+  display: grid;
+  place-items: center;
+  transform: translate3d(0, var(--parallax-y, 0px), 0);
+}
+.care-object .physio-icon { width: 120px; height: 103px; }
+.service-object {
+  position: absolute;
+  top: 13%;
+  right: 4%;
+  width: 220px;
+  height: 190px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.service-object .physio-icon { width: 145px; height: 125px; }
+.journey-step-icon {
+  width: 52px;
+  min-width: 52px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.journey-step-icon .physio-icon { width: 52px; height: 45px; }
+.journey-step { grid-template-columns: 52px 1fr 22px; }
+.map-coordinates { font-size: 9px; line-height: 1.7; letter-spacing: .14em; text-align: right; }
+@media (max-width: 760px) {
+  .hero-art .art-core { width: min(64%, 275px); }
+  .hero-art .physio-icon { width: 130px; height: 112px; }
+  .care-object { position: absolute; right: 0; bottom: -95px; width: 135px; min-height: 120px; opacity: .88; }
+  .care-object .physio-icon { width: 100px; height: 86px; }
+  .service-object { width: 190px; height: 160px; top: 13%; right: 1%; }
+  .service-object .physio-icon { width: 130px; height: 112px; }
+}
+@media (max-width: 420px) {
+  .service-object { width: 160px; height: 145px; right: 0; }
+  .service-object .physio-icon { width: 115px; height: 99px; }
+  .journey-step { grid-template-columns: 42px 1fr 15px; gap: 12px; }
+  .journey-step-icon { width: 42px; min-width: 42px; }
+  .journey-step-icon .physio-icon { width: 42px; height: 36px; }
+}
+
+
+/* As perguntas frequentes também usam um objeto da sprite, em vez de um glifo. */
+.faq-item summary::after {
+  content: "";
+  top: 20px;
+  right: 0;
+  width: 37px;
+  height: 34px;
+  color: transparent;
+  font-size: 0;
+  background-image: url("assets/fisio-icons.avif");
+  background-repeat: no-repeat;
+  background-size: 600% 400%;
+  background-position: 80% 100%;
+}
+.faq-item[open] summary::after { transform: rotate(8deg); }

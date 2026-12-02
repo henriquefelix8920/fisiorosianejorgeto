@@ -5,9 +5,9 @@ Site institucional estático, em português brasileiro, para apresentar a atuaç
 ## Estrutura
 
 - `index.html`: conteúdo, metadados SEO e dados estruturados do negócio.
-- `styles.css` e `motion-overrides.css`: identidade visual responsiva, componentes e transições de profundidade.
+- `styles.css`, `motion-overrides.css` e `physio-icons.css`: identidade visual responsiva, motion e sprite de ícones.
 - `script.js`: menu mobile, revelações no scroll e cenas sincronizadas à rolagem.
-- `favicon.svg`: monograma vetorial original.
+- `assets/fisio-icons.avif`: sprite de equipamentos recortados da imagem 1 escolhida.\n- `favicon.svg`: monograma vetorial original.
 - `docs/`: estratégia, design system, motion, procedência e auditoria.
 
 ## Stack

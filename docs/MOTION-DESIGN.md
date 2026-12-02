@@ -73,3 +73,8 @@ A ilustração abstrata do hero combina camadas orbitais, linha vetorial SVG, su
 ## Validação
 
 A implementação foi revisada estaticamente. Não havia navegador automatizado ou ambiente de preview associado à execução para validar visualmente a transição ao rolar devagar/rápido, reverter, pausar no meio ou medir o comportamento em viewports reais. Esses testes estão marcados como não executados no relatório de auditoria.
+
+
+## Atualização de ícones
+
+A ilustração humana vetorial foi substituída por recortes fotográficos de equipamentos de fisioterapia provenientes da imagem 1 selecionada pelo usuário. Os ícones usam uma sprite AVIF de 24 objetos em fundo transparente e preservam os efeitos de profundidade do hero e o parallax do bloco de cuidado.
