@@ -2724,3 +2724,94 @@ a.gold-action-button > span { padding-inline: 1.45rem; }
     height: 260px;
   }
 }
+
+
+/* Overrides explícitos para garantir que nenhuma variante antiga escape da cor tangerina */
+button,
+.button,
+.button:hover,
+.button:focus-visible,
+.button-primary,
+.button-primary:hover,
+.button-secondary,
+.button-secondary:hover,
+.button-sun,
+.button-sun:hover,
+.header-cta,
+.header-cta:hover,
+.mobile-menu-cta,
+.mobile-menu-cta:hover,
+.pain-mini-cta a,
+.pain-mini-cta a:hover,
+a.gold-action-button,
+a.gold-action-button:hover,
+.menu-button,
+.menu-button:hover,
+.menu-close,
+.menu-close:hover {
+  color: #0B352A;
+  border-color: #FF6B35;
+  background-color: #FF6B35;
+  background-image:
+    linear-gradient(110deg, transparent 28%, rgba(255, 255, 255, 0.5) 46%, transparent 63%);
+  background-size: 240% 100%;
+  background-position: 140% 0;
+  background-repeat: no-repeat;
+  box-shadow: 0 10px 25px rgba(255, 107, 53, 0.3);
+  animation:
+    tangerine-button-float 3.1s ease-in-out infinite,
+    tangerine-button-shine 4.6s ease-in-out infinite;
+  text-decoration: none;
+}
+
+button:hover,
+.button:hover,
+.button-primary:hover,
+.button-secondary:hover,
+.button-sun:hover,
+.header-cta:hover,
+.mobile-menu-cta:hover,
+.pain-mini-cta a:hover,
+a.gold-action-button:hover,
+.menu-button:hover,
+.menu-close:hover {
+  color: #0B352A;
+  border-color: #FF6B35;
+  background-color: #FF6B35;
+  filter: saturate(1.12) brightness(1.04);
+}
+
+button:active,
+.button:active,
+.header-cta:active,
+.mobile-menu-cta:active,
+.pain-mini-cta a:active,
+a.gold-action-button:active,
+.menu-button:active,
+.menu-close:active {
+  filter: brightness(0.97);
+}
+
+button:disabled,
+.button:disabled {
+  animation: none;
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button,
+  .button,
+  .button-primary,
+  .button-secondary,
+  .button-sun,
+  .header-cta,
+  .mobile-menu-cta,
+  .pain-mini-cta a,
+  a.gold-action-button,
+  .menu-button,
+  .menu-close {
+    animation: none;
+    transform: none;
+  }
+}
