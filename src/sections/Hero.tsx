@@ -1,6 +1,5 @@
 import { Activity, ArrowDown, HeartHandshake, MapPin, Phone, Sparkles } from "lucide-react";
 import { BlurText } from "@/components/BlurText";
-import { AmbientScene } from "@/components/AmbientScene";
 import { TiltCard } from "@/components/TiltCard";
 import { contact, copy, heroCards } from "@/data/content";
 
@@ -51,7 +50,7 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
         <div className="hero-visual" data-hero-scene>
           <div className="hero-scene-frame">
             <div className="ambient-orbit-caption">{copy.heroVisualCaption}</div>
-            <AmbientScene reducedMotion={reducedMotion} />
+            <video className="hero-background-video" src="/HappyHorse%201.1_1795616853351.mp4" autoPlay={!reducedMotion} muted loop playsInline preload="metadata" aria-hidden="true" />
             <div className="floating-card-stack" aria-label="Informações sobre o atendimento">
               {heroCards.map((card, index) => {
                 const Icon = cardIcons[index] ?? Sparkles;
