@@ -77,4 +77,4 @@ A implementação foi revisada estaticamente. Não havia navegador automatizado 
 
 ## Atualização de ícones
 
-A ilustração humana vetorial foi substituída por recortes fotográficos de equipamentos de fisioterapia provenientes da imagem 1 selecionada pelo usuário. Os ícones usam uma sprite AVIF de 24 objetos em fundo transparente e preservam os efeitos de profundidade do hero e o parallax do bloco de cuidado.
+A antiga sprite raster fotográfica foi removida do fluxo visual. A interface utiliza agora pictogramas SVG 2D originais, com contorno uniforme, cores chapadas, sem sombras ou efeitos de volume. O arquivo externo contém símbolos reutilizáveis; a renderização é vetorial em qualquer escala.

@@ -47,11 +47,12 @@ As páginas acima foram consultadas em 2 de dezembro de 2026. Os itens estão id
 Nenhuma dependência externa. Não há `package.json`, import de biblioteca visual, `@font-face`, iframe, widget externo ou script remoto.
 
 
-## Atualização de ícones — imagem selecionada
+## Atualização de ícones — pictogramas vetoriais originais
 
-- **Origem:** primeira imagem gerada nesta conversa e aprovada pelo usuário como “imagem 1”.
-- **Processamento:** 24 equipamentos recortados, organizados em sprite de 6 colunas por 4 linhas com transparência; exportação AVIF otimizada em `assets/fisio-icons.avif`.
-- **Uso:** hero (modelo de coluna), cards de fisioterapia (bola de exercício) e acupuntura (bolas de massagem), bloco de cuidado e ícones nas etapas de atendimento.
-- **CSS:** `physio-icons.css`, com classes por equipamento e posições na sprite.
-- **Origem/licença:** imagem original gerada sob solicitação do usuário nesta conversa; recortes e otimização são derivados dela.
-- **Catálogo:** sprite própria do projeto a partir de imagem autorizada nesta conversa; sem ícones externos ou biblioteca de ícones.
+- **Origem:** desenhados como SVG próprio para esta versão, após rejeição da sprite fotográfica anterior pelo usuário.
+- **Tratamento visual:** 24 pictogramas 2D de formas planas, traço consistente, sem sombras, sem gradientes, sem brilho, sem perspectiva e sem rasterização.
+- **Paleta:** cores principais do site (`#174B46`, `#D47B5F`, `#F3F0E8`).
+- **Arquivo:** `assets/physio-icons.svg`, com símbolos reutilizáveis e prancha visual 6 × 4.
+- **Uso:** hero, serviços, etapas, controle do FAQ e marcador de localização.
+- **CSS:** `physio-icons.css`, dimensões vetoriais e regras responsivas.
+- **Dependências:** nenhuma biblioteca ou fonte de ícones externa.

@@ -1,38 +1,85 @@
-/* Sprite de 24 objetos recortados da imagem 1 aprovada pelo usuário. */
+/* Família de pictogramas SVG original. Vetorial, sem efeitos, sem sombras ou rasterização. */
 .physio-icon {
-  --icon-col: 0;
-  --icon-row: 0;
-  display: block;
-  flex: none;
-  width: 110px;
-  height: 95px;
-  background-image: url("assets/fisio-icons.avif");
-  background-repeat: no-repeat;
-  background-size: 600% 400%;
-  background-position: calc(var(--icon-col) * 20%) calc(var(--icon-row) * 33.333333%);
+  display:block;
+  flex:none;
+  width:64px;
+  height:64px;
+  overflow:visible;
 }
-.physio-icon--spine { --icon-col: 0; --icon-row: 0; }
-.physio-icon--exercise-ball { --icon-col: 1; --icon-row: 0; }
-.physio-icon--rolled-mat { --icon-col: 2; --icon-row: 0; }
-.physio-icon--dumbbells { --icon-col: 3; --icon-row: 0; }
-.physio-icon--resistance-loop { --icon-col: 4; --icon-row: 0; }
-.physio-icon--foam-roller { --icon-col: 5; --icon-row: 0; }
-.physio-icon--therapy-table { --icon-col: 0; --icon-row: 1; }
-.physio-icon--massage-gun { --icon-col: 1; --icon-row: 1; }
-.physio-icon--kinesiology-tape { --icon-col: 2; --icon-row: 1; }
-.physio-icon--reflex-hammer { --icon-col: 3; --icon-row: 1; }
-.physio-icon--balance-disc { --icon-col: 4; --icon-row: 1; }
-.physio-icon--knee-brace { --icon-col: 5; --icon-row: 1; }
-.physio-icon--balance-board { --icon-col: 0; --icon-row: 2; }
-.physio-icon--resistance-bands { --icon-col: 1; --icon-row: 2; }
-.physio-icon--ankle-weight { --icon-col: 2; --icon-row: 2; }
-.physio-icon--massage-balls { --icon-col: 3; --icon-row: 2; }
-.physio-icon--hot-cold-pack { --icon-col: 4; --icon-row: 2; }
-.physio-icon--therapy-gloves { --icon-col: 5; --icon-row: 2; }
-.physio-icon--walker { --icon-col: 0; --icon-row: 3; }
-.physio-icon--cones { --icon-col: 1; --icon-row: 3; }
-.physio-icon--pelvis-model { --icon-col: 2; --icon-row: 3; }
-.physio-icon--parallel-bars { --icon-col: 3; --icon-row: 3; }
-.physio-icon--pilates-ring { --icon-col: 4; --icon-row: 3; }
-.physio-icon--peanut-ball { --icon-col: 5; --icon-row: 3; }
-@media (prefers-reduced-motion: reduce) { .physio-icon { transform: none !important; } }
+.physio-icon--spine { color:#174B46; }
+.physio-icon--exercise-ball { color:#174B46; }
+.physio-icon--massage-balls { color:#174B46; }
+.physio-icon--acupuncture-needles { color:#174B46; }
+.physio-icon--resistance-bands { color:#174B46; }
+.hero-art .art-core {
+  width:min(64%,315px);
+  aspect-ratio:1;
+  border-radius:50%;
+}
+.hero-art .physio-icon { width:178px; height:178px; }
+.care-object {
+  position:relative;
+  width:210px;
+  min-height:170px;
+  margin:28px auto 0;
+  display:grid;
+  place-items:center;
+  transform:translate3d(0,var(--parallax-y,0px),0);
+}
+.care-object .physio-icon { width:140px; height:140px; }
+.service-object {
+  position:absolute;
+  top:13%;
+  right:4%;
+  width:220px;
+  height:190px;
+  display:grid;
+  place-items:center;
+  pointer-events:none;
+}
+.service-object .physio-icon { width:148px; height:148px; }
+.journey-step-icon {
+  width:52px;
+  min-width:52px;
+  height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.journey-step-icon .physio-icon { width:44px; height:44px; }
+.journey-step { grid-template-columns:52px 1fr 22px; }
+.map-pin-icon {
+  position:relative;
+  z-index:2;
+  width:58px;
+  height:58px;
+  filter:none;
+}
+.map-pin { display:none; }
+.map-coordinates { font-size:9px; line-height:1.7; letter-spacing:.14em; text-align:right; }
+.faq-item summary::after { content:none !important; background:none !important; }
+.faq-toggle-icon {
+  width:25px;
+  height:25px;
+  min-width:25px;
+  color:#174B46;
+  transition:transform .25s ease;
+}
+.faq-item[open] .faq-toggle-icon { transform:rotate(45deg); }
+.faq-item summary { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.faq-item summary::marker { content:""; }
+@media (max-width:760px) {
+  .hero-art .art-core { width:min(64%,275px); }
+  .hero-art .physio-icon { width:150px; height:150px; }
+  .care-object { position:absolute; right:0; bottom:-95px; width:135px; min-height:120px; opacity:.88; }
+  .care-object .physio-icon { width:105px; height:105px; }
+  .service-object { width:190px; height:160px; top:13%; right:1%; }
+  .service-object .physio-icon { width:126px; height:126px; }
+}
+@media (max-width:420px) {
+  .service-object { width:160px; height:145px; right:0; }
+  .service-object .physio-icon { width:112px; height:112px; }
+  .journey-step { grid-template-columns:42px 1fr 15px; gap:12px; }
+  .journey-step-icon { width:42px; min-width:42px; }
+  .journey-step-icon .physio-icon { width:38px; height:38px; }
+}

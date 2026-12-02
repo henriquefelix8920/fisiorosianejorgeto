@@ -76,4 +76,4 @@ Todos são implementados com HTML, CSS e SVG nativos, sem kit de UI ou bibliotec
 
 ## Ícones de equipamentos
 
-Os ícones são recortes de 24 objetos da primeira prancha de equipamentos aprovada pelo usuário. Foram organizados em uma sprite AVIF transparente de 6 × 4 posições e aplicados via CSS `background-position`. Não foi usada uma família externa de ícones.
+Os ícones foram refeitos como 24 pictogramas SVG 2D originais. A linguagem visual usa traço consistente e preenchimentos chapados dentro da paleta da marca. Não há sombras, gradientes, perspectiva, filtros, fotos ou biblioteca de ícones de terceiros. Os símbolos são escaláveis sem perda de nitidez.

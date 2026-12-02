@@ -526,18 +526,3 @@ h2 em { color: var(--brand-accent); }
 }
 
 
-/* As perguntas frequentes também usam um objeto da sprite, em vez de um glifo. */
-.faq-item summary::after {
-  content: "";
-  top: 20px;
-  right: 0;
-  width: 37px;
-  height: 34px;
-  color: transparent;
-  font-size: 0;
-  background-image: url("assets/fisio-icons.avif");
-  background-repeat: no-repeat;
-  background-size: 600% 400%;
-  background-position: 80% 100%;
-}
-.faq-item[open] summary::after { transform: rotate(8deg); }

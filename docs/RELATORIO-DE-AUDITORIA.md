@@ -46,3 +46,11 @@
 ## Pendências antes da divulgação
 
 Ver `docs/PENDENCIAS-E-CONTEUDO.md`: confirmar cores de marca, endereço, mini bio, fotos/logotipo autorizados, modalidades, horários, valores, convênios e eventual WhatsApp.
+
+
+## Revisão visual de ícones — segunda versão
+
+- **Aprovado estaticamente:** sprite fotográfica anterior removida do uso e substituída por 24 pictogramas SVG 2D originais, sem sombras, brilho, gradientes ou perspectiva.
+- **Aprovado estaticamente:** hero, cards, etapa da jornada, FAQ e marcador de localização usam a família SVG nova.
+- **Aprovado estaticamente:** mantida a remoção da numeração dos tópicos, serviços e etapas.
+- **Não executado:** inspeção visual em navegador e dispositivos físicos.
