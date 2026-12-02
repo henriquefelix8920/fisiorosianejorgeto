@@ -22,8 +22,8 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
           </p>
 
           <BlurText id="hero-title" className="hero-title" ariaLabel={copy.heroTitle}>
-            <span className="hero-title-line">Seu cuidado começa com atenção.</span>
-            <span className="hero-title-line hero-title-accent">Seu movimento, com novas possibilidades.</span>
+            <span className="hero-title-line">Fisioterapia e acupuntura.</span>
+            <span className="hero-title-line hero-title-accent">Cuidado atento ao seu movimento.</span>
           </BlurText>
 
           <p className="hero-subtitle" data-hero-fade>{copy.heroSubtitle}</p>
