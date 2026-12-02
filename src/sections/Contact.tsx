@@ -8,19 +8,19 @@ export function Contact() {
       <div className="contact-glow" aria-hidden="true" />
       <div className="section-container contact-layout">
         <div className="contact-copy" data-reveal>
-          <p className="eyebrow light">Localização · Veleiros</p>
+          <p className="eyebrow light">{copy.locationEyebrow}</p>
           <SplitText as="h2" id="location-title">{copy.locationTitle}</SplitText>
           <p>{copy.locationDescription}</p>
           <div className="address-block">
-            <span className="address-kicker">ENDEREÇO</span>
+            <span className="address-kicker">{copy.addressKicker}</span>
             <strong>{contact.address}</strong>
             <span>{contact.addressLine}</span>
           </div>
           <a className="button button-sun button-large contact-whatsapp-button" href={contact.phoneHref}>
             <Phone size={18} aria-hidden="true" />
-            <span>Ligar: {contact.phoneDisplay}</span>
+            <span>{copy.contactPhoneCta} {contact.phoneDisplay}</span>
           </a>
-          <span className="contact-response">{copy.contactDescription}</span>
+          <span className="contact-response">{copy.contactResponse}</span>
         </div>
 
         <div className="contact-cards" data-stagger>
@@ -58,7 +58,7 @@ export function Contact() {
         </div>
         <a className="button button-primary" href={contact.phoneHref}>
           <Phone size={18} aria-hidden="true" />
-          Ligar para agendar
+          Ligar para conversar
         </a>
       </div>
     </section>
