@@ -71,7 +71,7 @@ export function AmbientScene({ reducedMotion }: AmbientSceneProps) {
 
     const centralGeometry = track(new THREE.TorusKnotGeometry(1.08, 0.24, 144, 20));
     const centralMaterial = track(new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color("#AFC4B8"),
+      color: new THREE.Color("#82DCC5"),
       roughness: 0.28,
       metalness: 0.08,
       transmission: 0.18,
@@ -84,7 +84,7 @@ export function AmbientScene({ reducedMotion }: AmbientSceneProps) {
     group.add(central);
 
     const ringGeometry = track(new THREE.TorusGeometry(2.25, 0.018, 12, 160));
-    const ringMaterials = ["#285B52", "#D47B5F", "#AFC4B8"].map((color, index) =>
+    const ringMaterials = ["#008F70", "#FF6B35", "#82DCC5"].map((color, index) =>
       track(new THREE.MeshBasicMaterial({
         color: new THREE.Color(color),
         transparent: true,
@@ -99,7 +99,7 @@ export function AmbientScene({ reducedMotion }: AmbientSceneProps) {
     });
 
     const particleGeometry = track(new THREE.IcosahedronGeometry(0.085, 2));
-    const particleMaterials = ["#AFC4B8", "#285B52", "#D47B5F"].map((color) =>
+    const particleMaterials = ["#82DCC5", "#008F70", "#FF6B35"].map((color) =>
       track(new THREE.MeshStandardMaterial({
         color: new THREE.Color(color),
         roughness: 0.38,
@@ -120,7 +120,7 @@ export function AmbientScene({ reducedMotion }: AmbientSceneProps) {
     const ambient = new THREE.AmbientLight("#ffffff", 1.2);
     scene.add(ambient);
     for (let index = 0; index < 3; index += 1) {
-      const light = new THREE.DirectionalLight(index === 1 ? "#D47B5F" : "#ffffff", index === 0 ? 2.4 : 1.15);
+      const light = new THREE.DirectionalLight(index === 1 ? "#FF6B35" : "#ffffff", index === 0 ? 2.4 : 1.15);
       light.position.copy(lightPosition(index));
       scene.add(light);
     }
