@@ -11,8 +11,8 @@ export const contact = {
 
 export const navItems = [
   { label: "O cuidado", href: "#cuidado" },
-  { label: "Atuação", href: "#atuacao" },
-  { label: "Como funciona", href: "#jornada" },
+  { label: "Atendimentos", href: "#atuacao" },
+  { label: "Como começar", href: "#jornada" },
   { label: "Dúvidas", href: "#duvidas" },
   { label: "Localização", href: "#localizacao" },
 ];
@@ -20,33 +20,33 @@ export const navItems = [
 export const heroCards = [
   {
     icon: "heart",
-    title: "Atendimento individual",
-    text: "Um atendimento atento à sua história, às suas necessidades e ao que você deseja recuperar no dia a dia.",
+    title: "Escuta individual",
+    text: "Uma conversa para compreender sua história, sua rotina e o que você busca no atendimento.",
   },
   {
     icon: "activity",
     title: "Fisioterapia e acupuntura",
-    text: "A escolha da abordagem considera a avaliação profissional, seus objetivos e as necessidades de cada caso.",
+    text: "Duas modalidades de cuidado, consideradas conforme suas necessidades e a avaliação profissional.",
   },
   {
     icon: "map",
-    title: "Veleiros · São Paulo",
-    text: "Atendimento em Veleiros, Zona Sul de São Paulo.",
+    title: "Em Veleiros",
+    text: "Consultório na Av. Ipanema, 385, sala 2, Zona Sul de São Paulo.",
   },
 ];
 
 export const carePoints = [
   {
-    title: "Escuta",
-    text: "O cuidado começa com escuta e avaliação individual.",
+    title: "Escuta atenta",
+    text: "Você tem espaço para contar o que sente, o que mudou e o que espera do atendimento.",
   },
   {
-    title: "Avaliação individual",
-    text: "Cada pessoa chega com uma rotina, uma história e uma necessidade diferente.",
+    title: "Olhar individual",
+    text: "Seu histórico, sua rotina e suas necessidades ajudam a orientar a compreensão de cada caso.",
   },
   {
-    title: "Cuidado responsável",
-    text: "Definir, com responsabilidade profissional, os próximos passos do acompanhamento.",
+    title: "Orientação clara",
+    text: "As possibilidades de cuidado e os próximos passos são conversados com transparência.",
   },
 ];
 
@@ -55,95 +55,147 @@ export const services = [
     icon: "activity",
     title: "Fisioterapia",
     description:
-      "Acompanhamento voltado à função, à mobilidade e à recuperação, com condutas definidas a partir da avaliação de cada pessoa.",
-    result: "Consultar atendimento pelo telefone.",
+      "Atendimento voltado à função, à mobilidade e à recuperação. As condutas são definidas a partir da avaliação e das necessidades apresentadas.",
+    result: "Converse para esclarecer dúvidas sobre esta modalidade.",
   },
   {
     icon: "sparkles",
     title: "Acupuntura",
     description:
-      "Uma abordagem terapêutica que pode ser considerada conforme a avaliação, o histórico e as necessidades individuais.",
-    result: "Consultar atendimento pelo telefone.",
+      "Uma abordagem terapêutica que pode ser considerada conforme seu histórico, suas necessidades e a avaliação profissional.",
+    result: "Converse para esclarecer dúvidas sobre esta modalidade.",
+  },
+];
+
+export const aboutPrinciples = [
+  {
+    title: "Escuta",
+    text: "Você pode compartilhar o que sente e o que espera melhorar com o atendimento.",
+  },
+  {
+    title: "Avaliação",
+    text: "Seu histórico e suas necessidades orientam a compreensão de cada situação.",
+  },
+  {
+    title: "Orientação",
+    text: "As possibilidades de cuidado e os próximos passos são explicados com clareza.",
   },
 ];
 
 export const methodSteps = [
   {
-    title: "Conversa inicial",
-    text: "Entre em contato para explicar o que você está buscando e tirar dúvidas sobre o atendimento.",
+    title: "Primeiro contato",
+    text: "Ligue para (11) 98368-9093, conte o que está procurando e esclareça dúvidas sobre horários e condições.",
     icon: "message",
   },
   {
     title: "Avaliação individual",
-    text: "O cuidado considera seu histórico, suas necessidades e os objetivos que deseja alcançar.",
+    text: "O histórico e as necessidades apresentadas são considerados para compreender as possibilidades de atendimento.",
     icon: "clipboard",
   },
   {
-    title: "Plano de cuidado",
-    text: "As possibilidades de acompanhamento são conversadas de forma clara, respeitando a avaliação profissional.",
+    title: "Próximos passos",
+    text: "A indicação e as condutas são conversadas com base na avaliação profissional.",
     icon: "heart",
   },
 ];
 
 export const expectations = [
-  "Atendimento em Veleiros, Zona Sul de São Paulo.",
-  "A indicação de técnicas depende de avaliação individual.",
-  "Valores, convênios, duração das sessões e condições de atendimento devem ser confirmados diretamente pelo telefone.",
-  "Nenhum resultado é garantido.",
+  "O consultório fica na Av. Ipanema, 385, sala 2, em Veleiros, Zona Sul de São Paulo.",
+  "As modalidades informadas são fisioterapia e acupuntura.",
+  "Valores, convênios, horários e duração das sessões devem ser confirmados por telefone.",
+  "A indicação e as condutas dependem de avaliação profissional. Não há promessa de resultados.",
 ];
 
 export const faqs = [
   {
-    question: "Como faço para agendar?",
+    question: "Como faço para agendar um atendimento?",
     answer:
-      "Ligue para (11) 98368-9093 para conversar sobre o atendimento e consultar a disponibilidade de horários.",
+      "Ligue para (11) 98368-9093 para conversar sobre o que você procura e confirmar a disponibilidade de horários.",
   },
   {
-    question: "Como sei qual atendimento é indicado?",
+    question: "Preciso saber qual atendimento escolher?",
     answer:
-      "A indicação depende da avaliação individual. No primeiro contato, você pode explicar sua necessidade e tirar dúvidas sobre os próximos passos.",
+      "Não é necessário chegar com uma escolha definida. Conte o que está buscando pelo telefone; a indicação é conversada a partir das suas necessidades e da avaliação profissional.",
   },
   {
-    question: "Quais são os valores e as formas de atendimento?",
+    question: "Como consulto valores, convênios e horários?",
     answer:
-      "Valores, convênios, duração das sessões e condições de atendimento devem ser confirmados diretamente pelo telefone.",
+      "Essas informações são confirmadas diretamente pelo telefone (11) 98368-9093. Entre em contato antes de agendar para consultar valores, convênios, duração das sessões e disponibilidade.",
   },
   {
     question: "Onde fica o consultório?",
     answer:
-      "O endereço informado é Av. Ipanema, 385, sala 2, no bairro Veleiros, Zona Sul de São Paulo. Consulte a rota antes de sair.",
+      "O endereço é Av. Ipanema, 385, sala 2, no bairro Veleiros, Zona Sul de São Paulo. Use o link de localização para consultar a rota.",
   },
 ];
 
 export const copy = {
-  heroEyebrow: "Fisioterapia · Acupuntura · Veleiros",
-  heroTitle: "Seu corpo merece cuidado. Seu movimento, novas possibilidades.",
+  headerCta: "Ligar",
+  heroEyebrow: "Fisioterapia e acupuntura · Veleiros, São Paulo",
+  heroTitle: "Seu cuidado começa com atenção. Seu movimento, com novas possibilidades.",
   heroSubtitle:
-    "Um atendimento atento à sua história, às suas necessidades e ao que você deseja recuperar no dia a dia.",
-  heroNote: "Atendimento em Veleiros, Zona Sul de São Paulo.",
-  careEyebrow: "Cuidar é entender cada história",
-  careTitle: "O ponto de partida é você.",
+    "Na Rosiane Jorgeto, o primeiro passo é ouvir você. A conversa e a avaliação ajudam a compreender suas necessidades e a orientar os próximos passos.",
+  heroPrimaryCta: "Ligar para conversar",
+  heroSecondaryCta: "Conheça os atendimentos",
+  heroVisualCaption: "ESCUTA · AVALIAÇÃO · CUIDADO",
+  heroNote: "Av. Ipanema, 385 · sala 2 · Veleiros",
+  heroScrollCue: "Role para conhecer o cuidado",
+
+  careEyebrow: "Um cuidado que começa por ouvir",
+  careTitle: "Antes de definir o caminho, é importante conhecer você.",
   careLead:
-    "Cada pessoa chega com uma rotina, uma história e uma necessidade diferente. Por isso, o cuidado começa com escuta e avaliação individual.",
+    "Cada pessoa chega com uma história, uma rotina e expectativas próprias. Por isso, o cuidado começa com escuta e avaliação individual.",
   careBody:
-    "O objetivo é compreender o que está acontecendo, conversar sobre suas prioridades e definir, com responsabilidade profissional, os próximos passos do acompanhamento.",
-  servicesEyebrow: "Formas de cuidar",
-  servicesTitle: "Recursos diferentes. Um cuidado atento.",
+    "Esse olhar ajuda a compreender o que você está vivendo, esclarecer dúvidas e conversar sobre as possibilidades de acompanhamento. As decisões são orientadas pela avaliação profissional, sem soluções iguais para todos.",
+  careCta: "Conversar sobre atendimento",
+  careMiniCta: "Cada história merece ser ouvida com atenção.",
+
+  servicesEyebrow: "Áreas de atendimento",
+  servicesTitle: "Fisioterapia e acupuntura, com atenção individual.",
   servicesDescription:
-    "A escolha da abordagem considera a avaliação profissional, seus objetivos e as necessidades de cada caso.",
+    "São duas modalidades de atendimento. A indicação e as condutas dependem das necessidades apresentadas e da avaliação profissional.",
   servicesDisclaimer:
-    "A indicação de técnicas e a definição do plano de cuidado dependem de avaliação individual. Nenhum resultado é garantido.",
-  methodEyebrow: "Um caminho com você",
-  methodTitle: "Cuidado com clareza, do primeiro contato em diante.",
+    "A indicação de atendimento e a definição das condutas dependem de avaliação profissional. Não há promessa de resultados.",
+  serviceInfoTitle: "Informações sobre esta modalidade",
+  serviceCta: "Falar sobre este atendimento",
+
+  aboutEyebrow: "Sobre o cuidado",
+  aboutTitle: "Um atendimento que considera a sua história.",
+  aboutLead:
+    "Não existem duas rotinas iguais — e as necessidades de cada pessoa também são diferentes.",
+  aboutBody:
+    "O objetivo é compreender o que motivou sua busca, ouvir suas prioridades e explicar com clareza as possibilidades de cuidado. A avaliação profissional orienta a conversa sobre os próximos passos.",
+
+  methodEyebrow: "Como começar",
+  methodTitle: "Da primeira ligação aos próximos passos, com clareza.",
   methodDescription:
-    "Conheça uma forma simples de iniciar a conversa e entender qual atendimento faz sentido para o seu momento.",
-  faqTitle: "Dúvidas que podem ajudar você a começar.",
-  locationTitle: "Um espaço de cuidado em Veleiros.",
+    "Um contato simples é o começo para tirar dúvidas, explicar o que você procura e entender as possibilidades de atendimento.",
+  methodCta: "Ligar para conversar",
+  expectationsTitle: "Informações importantes antes de agendar.",
+
+  faqEyebrow: "Dúvidas frequentes",
+  faqTitle: "O que você precisa saber para dar o primeiro passo.",
+  faqDescription:
+    "Informações sobre indicação, horários e condições de atendimento podem ser confirmadas diretamente por telefone.",
+  faqCta: "Ligar para tirar dúvidas",
+
+  locationEyebrow: "Localização · Veleiros",
+  locationTitle: "O consultório fica na Zona Sul de São Paulo.",
   locationDescription:
-    "Consulte o endereço e planeje sua chegada ao consultório na Zona Sul de São Paulo.",
-  contactEyebrow: "O próximo passo pode começar aqui",
-  contactTitle: "Vamos conversar sobre o seu cuidado?",
+    "O atendimento acontece em Veleiros, na Av. Ipanema, 385, sala 2. Consulte a rota e confirme a disponibilidade antes de se deslocar.",
+  addressKicker: "COMO CHEGAR",
+
+  contactEyebrow: "Vamos conversar",
+  contactTitle: "Conte o que você está procurando.",
   contactDescription:
-    "Entre em contato para saber mais sobre os atendimentos e consultar a disponibilidade.",
-  footerNote: "Informações de atendimento sujeitas à confirmação direta.",
+    "Ligue para saber mais sobre fisioterapia e acupuntura, esclarecer dúvidas e confirmar a disponibilidade de horários.",
+  contactPhoneCta: "Ligar para",
+  contactResponse: "Atendimento por telefone para informações e agendamento.",
+
+  footerBrand:
+    "Fisioterapia e acupuntura com atenção às necessidades de cada pessoa, em Veleiros, São Paulo.",
+  footerNavTitle: "Explore o site",
+  footerContactTitle: "Fale com o consultório",
+  footerNote: "Consulte diretamente as condições e a disponibilidade do atendimento.",
 };
