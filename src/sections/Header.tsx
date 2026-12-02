@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { Logo } from "@/components/Logo";
-import { contact, navItems } from "@/data/content";
+import { contact, copy, navItems } from "@/data/content";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -61,7 +61,7 @@ export function Header() {
 
       <a className="header-cta" href={contact.phoneHref}>
         <Phone size={17} aria-hidden="true" />
-        <span>Agendar</span>
+        <span>{copy.headerCta}</span>
       </a>
 
       <button
