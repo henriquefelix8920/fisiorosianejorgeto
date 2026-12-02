@@ -1,44 +1,53 @@
 # Rosiane Jorgeto — Fisioterapia e Acupuntura
 
-Site institucional estático, em português brasileiro, para apresentar a atuação profissional, orientar quem deseja iniciar um atendimento e facilitar o contato com o consultório em Veleiros, São Paulo.
+Site institucional em React, TypeScript e Vite. A arquitetura visual e os componentes foram migrados do projeto de referência `henriquefelix8920/fisioterapeuta`, com adaptação da paleta, da marca e do conteúdo para Rosiane Jorgeto.
 
-## Estrutura
+## O que foi preservado da referência
 
-- `index.html`: conteúdo, metadados SEO e dados estruturados do negócio.
-- `styles.css`, `motion-overrides.css` e `physio-icons.css`: identidade visual responsiva, motion e sprite de ícones.
-- `script.js`: menu mobile, revelações no scroll e cenas sincronizadas à rolagem.
-- `assets/physio-icons.svg`: sprite vetorial original com 24 pictogramas de equipamentos de fisioterapia.
-- `favicon.svg`: monograma vetorial original.
-- `docs/`: estratégia, design system, motion, procedência e auditoria.
+- Cabeçalho flutuante com navegação desktop e menu mobile acessível.
+- Hero em duas colunas, com cena 3D em Three.js e cards inclináveis.
+- Painéis alternados, cards, superfícies translúcidas e tipografia expressiva.
+- Títulos com SplitText/BlurText e animações de entrada.
+- Transições de profundidade com GSAP ScrollTrigger, reveals, parallax e sticky.
+- Seções reutilizáveis e componentes separados em `src/components`, `src/sections`, `src/hooks` e `src/data`.
+- Layout responsivo e preferência por movimento reduzido.
+
+## Conteúdo da Rosiane
+
+Os textos e dados mantidos são os do site atual: nome Rosiane Jorgeto, modalidades fisioterapia e acupuntura, telefone (11) 98368-9093, Instagram informado e endereço Av. Ipanema, 385, sala 2, Veleiros — São Paulo/SP.
+
+Não foram importadas informações, credenciais, avaliações, horários, preços ou modalidades do site de referência. O botão principal usa ligação telefônica; não presume WhatsApp.
 
 ## Stack
 
-HTML semântico, CSS e JavaScript nativos. Não há etapa de build nem dependências npm: a escolha mantém o site leve, simples de hospedar e fácil de editar. O motion usa APIs nativas do navegador e não adiciona bibliotecas externas.
+- React 19 + TypeScript + Vite.
+- GSAP + ScrollTrigger + SplitText.
+- Three.js para a cena ambiente do hero.
+- Lucide React para ícones lineares de interface.
+- Tailwind/PostCSS presentes na configuração-base do projeto de referência.
 
 ## Executar localmente
 
-Com Python 3 instalado:
+Requer Node.js 20.19 ou superior.
 
 ```bash
-python3 -m http.server 4173
+npm install
+npm run dev
 ```
 
-Acesse http://localhost:4173.
+O servidor local abre na porta 3000.
 
-Também é possível abrir `index.html` diretamente, mas um servidor local reproduz melhor a navegação e o carregamento dos arquivos relativos.
+## Build de produção
+
+```bash
+npm run build
+npm run preview
+```
 
 ## Publicação
 
-O projeto pode ser servido por qualquer hospedagem estática. Para GitHub Pages, abra **Settings → Pages**, selecione a branch `main` e a pasta raiz (`/`) como origem, caso essa opção esteja habilitada para o repositório. Não há domínio customizado configurado neste projeto.
+O Vite está configurado com caminhos relativos (`base: "./"`) para suportar hospedagem estática em subpasta. Para GitHub Pages, selecione `main` e a pasta raiz em **Settings → Pages**, caso essa opção esteja habilitada. Nenhum deploy ou domínio foi configurado durante esta alteração.
 
-Nenhuma configuração de hospedagem, domínio, DNS, cobrança ou serviço pago foi alterada durante a criação.
+## Observações
 
-## Contato
-
-O CTA telefônico utiliza o número público exibido na ficha comercial consultada: **(11) 98368-9093**. O site não presume que esse número receba mensagens por WhatsApp e não coleta dados de saúde.
-
-## Conteúdo e validação
-
-As informações de endereço e categoria profissional foram transcritas da ficha pública do negócio. O perfil do Instagram é linkado, mas não foi possível consultar suas publicações nesta execução. Não foram inventados currículo, títulos, CREFITO, depoimentos, preços, horários, convênios ou resultados clínicos.
-
-Consulte `docs/PENDENCIAS-E-CONTEUDO.md` antes de divulgar a versão final para confirmar a paleta provisória e os dados comerciais que não estavam disponíveis. Consulte `docs/RELATORIO-DE-AUDITORIA.md` para separar verificações estáticas de testes que não puderam ser executados.
+A paleta continua sendo a proposta provisória do projeto atual (`#F3F0E8`, `#174B46`, `#D47B5F`). O perfil do Instagram e os dados comerciais que ainda precisam de confirmação permanecem descritos em `docs/PENDENCIAS-E-CONTEUDO.md`.

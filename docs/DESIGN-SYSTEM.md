@@ -1,79 +1,54 @@
-# Design system
+# Design system — Rosiane Jorgeto
 
-## Conceito
+## Base de referência
 
-**Movimento com presença:** uma linguagem editorial, humana e tranquila, com bastante espaço negativo, contrastes de escala e grafismos lineares que sugerem mobilidade sem representar uma pessoa real ou uma cena clínica fictícia.
+A estrutura de interface e a linguagem visual foram adaptadas do repositório privado `henriquefelix8920/fisioterapeuta`. A adaptação preserva os padrões de layout, seções e componentes da referência, mas mantém o conteúdo, a profissional, os serviços e os dados comerciais do projeto Rosiane Jorgeto.
 
-A interface prioriza clareza, segurança de leitura e contato direto. Não há fotografia de banco, retrato gerado ou material visual atribuído à profissional sem autorização.
+## Paleta
 
-## Paleta principal 60 / 30 / 10
-
-A paleta foi criada como **hipótese provisória**, pois o briefing não trouxe os três HEX internos solicitados no método.
-
-| Papel | HEX | Aplicação aproximada |
+| Papel | HEX | Função |
 |---|---|---|
-| Dominante — 60% | `#F3F0E8` | fundos principais, áreas de leitura e superfícies claras |
-| Secundária — 30% | `#174B46` | cabeçalho, painéis escuros, títulos e estrutura |
-| Destaque — 10% | `#D47B5F` | CTA prioritário, detalhes, marcadores e ênfases |
+| Dominante | `#F3F0E8` | Fundo claro e superfícies principais |
+| Secundária | `#174B46` | Estrutura, cabeçalho, painéis escuros e títulos |
+| Destaque | `#D47B5F` | CTAs, detalhes, ícones de ênfase e estados ativos |
 
-Não foi criada uma quarta cor de identidade. Tons translúcidos e gradientes são derivados dessas três cores. Neutros funcionais pontuais (`#1D302D`, `#62706A`, `#FBFAF6` e branco) são usados apenas para legibilidade, texto auxiliar e superfície, sem função de cor de marca.
-
-**Importante:** confirmar a paleta com a responsável antes de considerar a identidade visual definitiva.
+Tons auxiliares são derivados dessas cores: creme claro, verde suave, verde profundo e terracota claro. A paleta continua provisória até confirmação da responsável.
 
 ## Tipografia
 
-- **Títulos:** Georgia / Times New Roman, pilha serifada nativa do sistema.
-- **Corpo e interface:** system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif.
-- **Origem:** fontes locais/nativas; nenhum arquivo tipográfico externo, serviço de fontes ou CDN.
-- **Escala:** títulos fluidos com `clamp()`; corpo entre 13–19 px conforme hierarquia e contexto.
-- **Relação de escala:** referência seletiva à proporção áurea (φ ≈ 1,618), adaptada à legibilidade e às larguras reais do conteúdo.
+- Sora: títulos do hero e chamadas de alto impacto.
+- Cormorant Garamond: títulos editoriais e títulos de cards.
+- DM Sans: corpo, navegação e interface.
+- Fontes carregadas do Google Fonts como na referência.
 
-## Layout e espaçamento
+## Componentes estruturais
 
-- Largura máxima de conteúdo: 1180 px; cabeçalho até 1380 px.
-- Margens laterais fluidas: `clamp(22px, 5.5vw, 88px)`.
-- Seções com ritmo vertical amplo: aproximadamente 88–156 px.
-- Grid principal: duas colunas em hero, serviços, jornada e localização; uma coluna em mobile.
-- Cards com bordas finas, superfícies sólidas e profundidade discreta.
-- Escala de espaços recorrentes: 8 / 12 / 18 / 24 / 32 / 48 / 64 px, com adaptações responsivas.
+- Header flutuante com navegação desktop e diálogo mobile com foco controlado.
+- Hero em duas colunas com cena ambiente WebGL e cards de informação.
+- Cards de conteúdo com hover/tilt, superfícies translúcidas e profundidade.
+- Seção de cuidado com cards assimétricos.
+- Cards de serviços em grade responsiva.
+- Painel “Sobre” com marca tipográfica e princípios de atendimento, sem inventar currículo ou formação.
+- Seção de jornada com coluna sticky e etapas em cards.
+- FAQ com `details/summary`.
+- Seção de localização/contato e footer com canais reais da profissional.
 
-## Componentes próprios
+## Ícones
 
-- Cabeçalho com navegação e menu mobile acessível.
-- Hero com ilustração vetorial abstrata original.
-- Cartões de modalidades.
-- Etapas da jornada de atendimento.
-- FAQ nativo com `details/summary`.
-- Painel conceitual de localização e links diretos para o mapa.
-- CTA telefônico e rodapé.
+A aplicação usa ícones vetoriais lineares do Lucide React. Não usa a sprite ilustrada da referência nem o sprite anterior do site Rosiane. Os ícones são mantidos sem sombras, sem bitmap e sem efeitos de volume.
 
-Todos são implementados com HTML, CSS e SVG nativos, sem kit de UI ou biblioteca independente de ícones.
+## Responsividade
 
-## Fundos e profundidade
+Os breakpoints principais acompanham a referência:
+- Desktop: até 3 colunas onde o conteúdo permite.
+- Até 1080 px: grids de conteúdo passam a uma coluna.
+- Até 820 px: navegação desktop é substituída pelo menu mobile.
+- Até 520 px: tipografia, espaçamentos e cards são ajustados para telefones.
 
-- Superfícies planas alternadas entre dominante e secundária.
-- Gradientes CSS discretos feitos apenas com a paleta.
-- Formas orbitais, arcos e linhas em SVG/CSS como composição nativa.
-- Perspectiva e planos 2.5D construídos com `perspective`, `transform-style`, `translate3d`, `rotateX` e `scale`.
-- Sem texturas, imagens de fundo, partículas de terceiros ou vídeos externos.
+## Acessibilidade
 
-## Breakpoints
-
-- Até 420 px: composição compacta e CTA/links em fluxo vertical.
-- Até 760 px: navegação colapsável, grid em uma coluna, motion simplificado.
-- Até 980 px: redução das colunas e das dimensões de elementos decorativos.
-- Acima de 980 px: composição desktop integral.
-
-## Interações e acessibilidade
-
-- Foco visível em links, botões e resumo de FAQ.
-- Contrastes e cores testados por revisão estática; não há medição automatizada de WCAG nesta entrega.
-- Menu mobile comunica estado com `aria-expanded` e fecha ao navegar ou pressionar Escape.
-- Informações não dependem de hover.
-- `prefers-reduced-motion: reduce` elimina transformações contínuas e mantém conteúdo visível.
-- CTAs têm destino telefônico ou URL real; não existem botões sem ação.
-
-
-## Ícones de equipamentos
-
-Os ícones foram refeitos como 24 pictogramas SVG 2D originais. A linguagem visual usa traço consistente e preenchimentos chapados dentro da paleta da marca. Não há sombras, gradientes, perspectiva, filtros, fotos ou biblioteca de ícones de terceiros. Os símbolos são escaláveis sem perda de nitidez.
+- Skip link e landmarks semânticos.
+- Foco visível e menu móvel com Escape e focus trap.
+- FAQ nativo com teclado.
+- Conteúdo disponível sem animação.
+- Hook de `prefers-reduced-motion` e CSS para reduzir transições.

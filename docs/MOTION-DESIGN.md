@@ -1,80 +1,37 @@
-# Motion design — storyboard e implementação
+# Motion design — Rosiane Jorgeto
 
-## Conceito
+## Arquitetura
 
-**Ritmo, mobilidade e profundidade serena.** O movimento comunica continuidade e cuidado sem transformar a página em slideshow, limitar o scroll nativo ou competir com a leitura. A cena central é uma composição abstrata de arcos e linhas, não uma representação anatômica ou fotografia real.
+A implementação de animações foi adaptada da base de referência `henriquefelix8920/fisioterapeuta`:
+- GSAP para timelines e animações de entrada.
+- ScrollTrigger para scrub, profundidade de painéis, reveals e elementos sticky/parallax.
+- SplitText para animação por palavras em títulos.
+- Three.js para a cena ambiente 3D do hero.
+- CSS para hover, microinterações, fallback ambiental e breakpoints.
 
-## Motor principal
+## Sequência de seções
 
-- CSS e APIs nativas do navegador.
-- `IntersectionObserver` para revelações de entrada.
-- `requestAnimationFrame` com listener de scroll passivo para os estados sincronizados à rolagem.
-- CSS transforms e custom properties para a transformação integral dos painéis.
-- Nenhuma biblioteca externa, runtime 3D, canvas ou WebGL.
+1. Hero — entrada do cabeçalho, texto, cards e cena 3D.
+2. O cuidado — painel em transição descendente, cards em sequência.
+3. Atuação — painel de profundidade, cards inclináveis no desktop.
+4. Sobre — painel descendente, órbitas e princípios do cuidado.
+5. Como funciona — painel de profundidade, sticky de introdução e cards de etapa.
+6. Dúvidas — painel descendente, perguntas nativas expansíveis.
+7. Localização/contato — painel de profundidade, cards de contato e CTA.
 
-## Storyboard por seção
+## Comportamentos
 
-| Ordem | Seção | Transição do painel | Movimento interno |
-|---|---|---|---|
-| 1 | Hero | **A — aproximação do fundo** | Entrada coreografada do texto e arte; órbita com rotação vinculada ao scroll; flutuação ambiental discreta |
-| 2 | O cuidado | **B — descida de cima para baixo** | Reveal do texto e deslocamento parallax do selo |
-| 3 | Atuação | **A — aproximação do fundo** | Entrada dos cartões em sequência e microinteração hover |
-| 4 | Como funciona | **B — descida de cima para baixo** | Introdução sticky no desktop; etapas reveladas durante a leitura; órbita decorativa com parallax |
-| 5 | Dúvidas | **A — aproximação do fundo** | Perguntas expansíveis por controle nativo; reveal progressivo |
-| 6 | Localização | **B — descida de cima para baixo** | Painel conceitual de localização com parallax leve |
-| 7 | Contato | **A — aproximação do fundo** | CTA entra após o painel; grafismo orbital decorativo |
+- `data-panel="depth"`: aproximação de painel via translateZ / scale / rotateX.
+- `data-panel="drop"`: descida do painel em direção à posição final.
+- `data-reveal`: entrada por opacidade e deslocamento vertical.
+- `data-stagger`: entrada sequenciada dos filhos.
+- `data-float-speed`: parallax leve dos cards do hero em desktop.
+- `AmbientScene`: objeto central, órbitas e partículas reagem lentamente ao tempo e ao ponteiro.
 
-## Transições completas de seção — regra 4.0
+## Fallbacks e segurança
 
-O atributo `data-panel` identifica o tipo da cena. O script calcula o centro estrutural do painel em relação ao centro da viewport e interpola suas propriedades com base na distância, sem alterar a altura nem o fluxo de layout.
-
-- **Movimento A — `data-panel="approach"`:** escala de aproximadamente 0,88 a 1; profundidade de -150 px a 0; inclinação X suave até 5°; opacidade aproximada de 0,82 a 1.
-- **Movimento B — `data-panel="drop"`:** deslocamento Y de cerca de -78 px a 0; profundidade de -70 px a 0; escala de 0,94 a 1; inclinação X suave até -3,5°; opacidade aproximada de 0,86 a 1.
-- A alternância é A/B/A/B/A/B/A nas sete seções principais.
-- O transform e a opacidade são aplicados ao elemento raiz `.panel`, que contém o fundo e todo o conteúdo da seção.
-- O valor é recalculado em rolagem descendente e ascendente e ao redimensionar.
-- O cabeçalho permanece em uma camada superior, com z-index próprio.
-- Não há scroll-jacking, scroll-snap obrigatório ou captura de gestos.
-
-## Scroll-triggered
-
-Elementos com `data-reveal` são observados por `IntersectionObserver`. A entrada combina opacidade e deslocamento vertical curto. O conteúdo permanece visível por padrão se o JavaScript não executar; a classe de estado de motion só é aplicada quando o script inicia.
-
-## Scroll-linked / scrub
-
-1. **Painéis inteiros:** escala, posição, profundidade, inclinação e opacidade interpolam continuamente com a posição de cada seção no viewport.
-2. **Formas de apoio:** elementos `data-parallax` recebem deslocamento vertical proporcional à posição relativa da viewport.
-3. **Órbita do hero:** o elemento `data-orbit` recebe rotação progressiva ligada ao scroll.
-
-## Sticky / pinned
-
-A introdução da seção “Como funciona” usa `position: sticky` em desktop enquanto a lista de etapas percorre a coluna ao lado. É uma cena sticky simples, não um pin que captura ou substitui a rolagem. Em mobile ela volta ao fluxo normal.
-
-## 2.5D
-
-A ilustração abstrata do hero combina camadas orbitais, linha vetorial SVG, superfície translúcida, perspectiva e rotações CSS em diferentes planos. É **profundidade 2.5D/CSS**, não um modelo 3D real ou uma cena WebGL.
-
-## Microinterações
-
-- Links e botões: mudança de cor e deslocamento curto em hover.
-- Cards: elevação discreta.
-- Menu mobile: estado expandido acessível, fecha após navegação e com Escape.
-- FAQ: interação nativa de teclado e toque com `details/summary`.
-
-## Adaptação e fallback
-
-- Desktop: amplitudes integrais descritas acima.
-- Mobile: transformações de painel reduzidas; sem profundidade Z ou inclinação, deslocamentos curtos e sem sticky.
-- `prefers-reduced-motion: reduce`: sem scrub, parallax, rotação ambiental ou reveal ocultando conteúdo; painéis permanecem estáticos.
-- Falha de JavaScript: conteúdo integralmente visível, navegação por âncoras e FAQ nativo continuam disponíveis.
-- Falha de WebGL: não se aplica; não existe WebGL no projeto.
-- Economia de dados: não há imagens ou vídeos externos para descarregar.
-
-## Validação
-
-A implementação foi revisada estaticamente. Não havia navegador automatizado ou ambiente de preview associado à execução para validar visualmente a transição ao rolar devagar/rápido, reverter, pausar no meio ou medir o comportamento em viewports reais. Esses testes estão marcados como não executados no relatório de auditoria.
-
-
-## Atualização de ícones
-
-A antiga sprite raster fotográfica foi removida do fluxo visual. A interface utiliza agora pictogramas SVG 2D originais, com contorno uniforme, cores chapadas, sem sombras ou efeitos de volume. O arquivo externo contém símbolos reutilizáveis; a renderização é vetorial em qualquer escala.
+- Three.js desativa a cena se WebGL não estiver disponível.
+- O hero possui fallback ambiental via CSS.
+- Em `prefers-reduced-motion: reduce`, as animações GSAP são desativadas e as transições CSS são reduzidas.
+- Menu mobile fecha ao navegar ou pressionar Escape e devolve foco ao botão.
+- Não há scroll-jacking: a rolagem nativa permanece sob controle do navegador.
