@@ -8,17 +8,17 @@ export function Footer() {
       <div className="section-container footer-grid">
         <div className="footer-brand">
           <Logo />
-          <p>Fisioterapia e acupuntura com cuidado individualizado em Veleiros, Zona Sul de São Paulo.</p>
+          <p>{copy.footerBrand}</p>
           <span>Rosiane Jorgeto</span>
         </div>
 
         <nav className="footer-nav" aria-label="Navegação do rodapé">
-          <strong>Navegação</strong>
+          <strong>{copy.footerNavTitle}</strong>
           {navItems.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
         </nav>
 
         <div className="footer-contact">
-          <strong>Contato</strong>
+          <strong>{copy.footerContactTitle}</strong>
           <a href={contact.phoneHref}><Phone size={17} aria-hidden="true" />{contact.phoneDisplay}</a>
           <a href={contact.instagramHref} target="_blank" rel="noreferrer"><Instagram size={17} aria-hidden="true" />{contact.instagramDisplay}</a>
           <a href={contact.addressHref} target="_blank" rel="noreferrer"><MapPin size={17} aria-hidden="true" />{contact.address}</a>
