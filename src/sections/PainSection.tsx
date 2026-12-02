@@ -15,7 +15,7 @@ export function PainSection() {
           <p className="care-lead">{copy.careLead}</p>
           <p>{copy.careBody}</p>
           <a className="text-link gold-action-button pain-complaint-button" href={contact.phoneHref}>
-            <span>Conversar sobre atendimento</span>
+            <span>{copy.careCta}</span>
             <ArrowRight size={16} aria-hidden="true" />
           </a>
         </div>
@@ -38,8 +38,8 @@ export function PainSection() {
 
       <div className="pain-mini-cta" data-reveal>
         <HeartHandshake size={25} aria-hidden="true" />
-        <p>{copy.careLead}</p>
-        <a href={contact.phoneHref}>Entre em contato</a>
+        <p>{copy.careMiniCta}</p>
+        <a href={contact.phoneHref}>{copy.careCta}</a>
       </div>
     </section>
   );
