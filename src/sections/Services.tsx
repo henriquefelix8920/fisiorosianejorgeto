@@ -28,11 +28,11 @@ export function Services() {
                 <SplitText as="h3">{service.title}</SplitText>
                 <p>{service.description}</p>
                 <div className="service-result">
-                  <strong>Informações e agendamento</strong>
+                  <strong>{copy.serviceInfoTitle}</strong>
                   <span>{service.result}</span>
                 </div>
                 <a className="gold-action-button service-card-cta" href={contact.phoneHref}>
-                  <span>Consultar atendimento</span>
+                  <span>{copy.serviceCta}</span>
                   <ArrowRight size={16} aria-hidden="true" />
                 </a>
               </TiltCard>
