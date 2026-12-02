@@ -23,8 +23,8 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
           </p>
 
           <BlurText id="hero-title" className="hero-title" ariaLabel={copy.heroTitle}>
-            <span className="hero-title-line">Seu corpo merece cuidado.</span>
-            <span className="hero-title-line hero-title-accent">Seu movimento, novas possibilidades.</span>
+            <span className="hero-title-line">Seu cuidado começa com atenção.</span>
+            <span className="hero-title-line hero-title-accent">Seu movimento, com novas possibilidades.</span>
           </BlurText>
 
           <p className="hero-subtitle" data-hero-fade>{copy.heroSubtitle}</p>
@@ -32,10 +32,10 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
           <div className="hero-actions" data-hero-fade>
             <a className="button button-primary" href={contact.phoneHref}>
               <Phone size={19} aria-hidden="true" />
-              Entre em contato
+              {copy.heroPrimaryCta}
             </a>
             <a className="button button-secondary" href="#atuacao">
-              Conheça a atuação
+              {copy.heroSecondaryCta}
               <ArrowDown size={17} aria-hidden="true" />
             </a>
           </div>
@@ -50,7 +50,7 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
 
         <div className="hero-visual" data-hero-scene>
           <div className="hero-scene-frame">
-            <div className="ambient-orbit-caption">CUIDADO · MOVIMENTO · BEM-ESTAR</div>
+            <div className="ambient-orbit-caption">{copy.heroVisualCaption}</div>
             <AmbientScene reducedMotion={reducedMotion} />
             <div className="floating-card-stack" aria-label="Informações sobre o atendimento">
               {heroCards.map((card, index) => {
@@ -74,8 +74,8 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
         </div>
       </div>
 
-      <a className="scroll-cue" href="#cuidado" aria-label="Rolar para a seção O cuidado">
-        <span>Role para conhecer</span>
+      <a className="scroll-cue" href="#cuidado" aria-label={copy.heroScrollCue}>
+        <span>{copy.heroScrollCue}</span>
         <ArrowDown size={16} aria-hidden="true" />
       </a>
     </section>
