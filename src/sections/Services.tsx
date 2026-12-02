@@ -1,4 +1,4 @@
-import { Activity, ArrowRight, Sparkles } from "lucide-react";
+import { Activity, ArrowRight, Phone, Sparkles } from "lucide-react";
 import { SplitText } from "@/components/SplitText";
 import { TiltCard } from "@/components/TiltCard";
 import { contact, copy, services } from "@/data/content";
