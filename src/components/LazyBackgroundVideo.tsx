@@ -54,4 +54,49 @@ export function LazyBackgroundVideo({
     };
 
     if (loadWhenVisible && "IntersectionObserver" in window) {
-      observer = new IntersectionObserv¶»§q«^
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (!entry.isIntersecting) return;
+          observer?.disconnect();
+          scheduleLoad();
+        },
+        { rootMargin: "320px 0px" },
+      );
+      observer.observe(video);
+    } else {
+      const afterPageLoad = () => {
+        loadTimerId = window.setTimeout(scheduleLoad, 2800);
+      };
+      if (document.readyState === "complete") afterPageLoad();
+      else window.addEventListener("load", afterPageLoad, { once: true });
+      return () => {
+        disposed = true;
+        window.removeEventListener("load", afterPageLoad);
+        if (loadTimerId !== undefined) window.clearTimeout(loadTimerId);
+        if (idleId !== undefined) idleWindow.cancelIdleCallback?.(idleId);
+        if (timerId !== undefined) window.clearTimeout(timerId);
+      };
+    }
+
+    return () => {
+      disposed = true;
+      observer?.disconnect();
+      if (idleId !== undefined) idleWindow.cancelIdleCallback?.(idleId);
+      if (timerId !== undefined) window.clearTimeout(timerId);
+      if (loadTimerId !== undefined) window.clearTimeout(loadTimerId);
+    };
+  }, [loadWhenVisible, reducedMotion, src]);
+
+  return (
+    <video
+      ref={videoRef}
+      className={className}
+      autoPlay={!reducedMotion}
+      muted
+      loop
+      playsInline
+      preload="none"
+      aria-hidden="true"
+    />
+  );
+}

@@ -1,7 +1,7 @@
 import { Activity, ArrowRight, Phone, Sparkles } from "lucide-react";
 import { SplitText } from "@/components/SplitText";
-import { LazyBackgroundVideo } from "@/components/LazyBackgroundVideo";
 import { TiltCard } from "@/components/TiltCard";
+import { LazyBackgroundVideo } from "@/components/LazyBackgroundVideo";
 import { contact, copy, services } from "@/data/content";
 
 const serviceIcons = [Activity, Sparkles];
@@ -30,4 +30,29 @@ export function Services({ reducedMotion }: { reducedMotion: boolean }) {
             const Icon = serviceIcons[index] ?? Activity;
             return (
               <TiltCard key={service.title} className={`service-card service-card-${index + 1}`} intensity={5}>
-      ¶»§q«^
+                <div className="service-card-top">
+                  <span className="service-icon"><Icon size={49} strokeWidth={1.45} aria-hidden="true" /></span>
+                </div>
+                <SplitText as="h3">{service.title}</SplitText>
+                <p>{service.description}</p>
+                <div className="service-result">
+                  <strong>{copy.serviceInfoTitle}</strong>
+                  <span>{service.result}</span>
+                </div>
+                <a className="gold-action-button service-card-cta" href={contact.phoneHref}>
+                  <span>{copy.serviceCta}</span>
+                  <ArrowRight size={16} aria-hidden="true" />
+                </a>
+              </TiltCard>
+            );
+          })}
+        </div>
+
+        <div className="services-note" data-reveal>
+          <Phone size={21} aria-hidden="true" />
+          <p>{copy.servicesDisclaimer}</p>
+        </div>
+      </div>
+    </section>
+  );
+}

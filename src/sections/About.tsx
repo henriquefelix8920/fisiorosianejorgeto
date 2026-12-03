@@ -32,4 +32,26 @@ export function About() {
             />
             <div className="about-orbital-copy">
               <strong>Rosiane Jorgeto</strong>
-          ¶»§q«^
+              <span>Fisioterapia Â· Acupuntura</span>
+            </div>
+          </div>
+
+          <div className="credential-list">
+            {aboutPrinciples.map((principle, index) => {
+              const Icon = principleIcons[index] ?? HeartHandshake;
+              return (
+              <article className="credential-card" key={principle.title}>
+                <span className="credential-icon"><Icon size={30} strokeWidth={1.6} aria-hidden="true" /></span>
+                <div>
+                  <h3>{principle.title}</h3>
+                  <p>{principle.text}</p>
+                </div>
+              </article>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
