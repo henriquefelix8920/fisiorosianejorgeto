@@ -8,16 +8,24 @@ const cardIcons = [HeartHandshake, Activity, MapPin];
 
 export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
   return (
-    <section id="inicio" className="hero-section section-panel panel-depth" data-panel="depth" aria-labelledby="hero-title">
+    <section id="inicio" className="hero-section section-panel panel-depth" aria-labelledby="hero-title">
       <div className="hero-bg" aria-hidden="true">
         <span className="hero-orb orb-a" />
         <span className="hero-orb orb-b" />
         <span className="hero-grid" />
       </div>
 
+      <div className="hero-video-backdrop" aria-hidden="true">
+        <LazyBackgroundVideo
+          className="hero-background-video"
+          src="/HappyHorse%201.1_1795616853351.mp4?v=20261203"
+          reducedMotion={reducedMotion}
+        />
+      </div>
+
       <div className="section-container hero-grid-layout">
         <div className="hero-copy">
-          <p className="eyebrow" data-hero-fade>
+          <p className="eyebrow" data-reveal>
             <span className="hero-eyebrow-dot" />
             {copy.heroEyebrow}
           </p>
@@ -27,9 +35,9 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
             <span className="hero-title-line hero-title-accent">Cuidado atento ao seu movimento.</span>
           </BlurText>
 
-          <p className="hero-subtitle" data-hero-fade>{copy.heroSubtitle}</p>
+          <p className="hero-subtitle" data-reveal>{copy.heroSubtitle}</p>
 
-          <div className="hero-actions" data-hero-fade>
+          <div className="hero-actions" data-reveal>
             <a className="button button-primary" href={contact.phoneHref}>
               <Phone size={19} aria-hidden="true" />
               {copy.heroPrimaryCta}
@@ -40,36 +48,29 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
             </a>
           </div>
 
-          <div className="hero-credentials" data-hero-fade>
+          <div className="hero-credentials" data-reveal>
             <span>Fisioterapia</span>
             <span>Acupuntura</span>
             <span>Veleiros · São Paulo</span>
           </div>
-          <p className="hero-note">{copy.heroNote}</p>
+          <p className="hero-note" data-reveal>{copy.heroNote}</p>
         </div>
 
-        <div className="hero-visual" data-hero-scene>
+        <div className="hero-visual">
           <div className="hero-scene-frame">
             <div className="ambient-orbit-caption">{copy.heroVisualCaption}</div>
-            <LazyBackgroundVideo
-              className="hero-background-video"
-              src="/HappyHorse%201.1_1795616853351.mp4?v=20261203"
-              reducedMotion={reducedMotion}
-            />
-            <div className="floating-card-stack" aria-label="Informações sobre o atendimento">
+            <div className="floating-card-stack" data-stagger aria-label="Informações sobre o atendimento">
               {heroCards.map((card, index) => {
                 const Icon = cardIcons[index] ?? Sparkles;
                 return (
-                  <div className={`floating-card-position float-${index + 1}`} data-hero-card data-float-speed={1 + index * 0.22} key={card.title}>
-                    <div className="floating-drift" style={{ animationDelay: `${index * 0.7}s` }}>
-                      <TiltCard className={`hero-float-card float-${index + 1}`} intensity={6}>
-                        <span className="hero-float-icon"><Icon size={27} strokeWidth={1.8} aria-hidden="true" /></span>
-                        <div>
-                          <strong>{card.title}</strong>
-                          <p>{card.text}</p>
-                        </div>
-                      </TiltCard>
-                    </div>
+                  <div className={`floating-card-position float-${index + 1}`} key={card.title}>
+                    <TiltCard className={`hero-float-card float-${index + 1}`} intensity={6}>
+                      <span className="hero-float-icon"><Icon size={27} strokeWidth={1.8} aria-hidden="true" /></span>
+                      <div>
+                        <strong>{card.title}</strong>
+                        <p>{card.text}</p>
+                      </div>
+                    </TiltCard>
                   </div>
                 );
               })}
