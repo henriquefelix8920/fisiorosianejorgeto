@@ -21,11 +21,9 @@ export function About() {
             <span className="orbit-ring ring-two" />
             <img
               className="about-portrait"
-              src="/rosiane-portrait-900.webp"
-              srcSet="/rosiane-portrait-540.webp 540w, /rosiane-portrait-900.webp 900w"
-              sizes="(max-width: 520px) 260px, (max-width: 1100px) 28vw, 290px"
-              width="900"
-              height="900"
+              src="/903916396_18184255315433153_8109289160930395253_n.jpg"
+              width="1080"
+              height="1080"
               alt="Rosiane Jorgeto"
               loading="lazy"
               decoding="async"

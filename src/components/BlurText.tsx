@@ -22,7 +22,6 @@ export function BlurText({ children, id, className, ariaLabel }: BlurTextProps) 
     if (
       !heading ||
       window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
-      window.matchMedia("(max-width: 767px)").matches
     ) {
       return;
     }

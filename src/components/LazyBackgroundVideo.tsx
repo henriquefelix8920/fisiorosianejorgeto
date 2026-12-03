@@ -22,11 +22,7 @@ export function LazyBackgroundVideo({
 
   useEffect(() => {
     const video = videoRef.current;
-    if (
-      !video ||
-      reducedMotion ||
-      window.matchMedia("(max-width: 767px)").matches
-    ) {
+    if (!video || reducedMotion) {
       return;
     }
 
@@ -47,7 +43,7 @@ export function LazyBackgroundVideo({
     const scheduleLoad = () => {
       if (disposed) return;
       if (idleWindow.requestIdleCallback) {
-        idleId = idleWindow.requestIdleCallback(loadVideo, { timeout: 1800 });
+        idleId = idleWindow.requestIdleCallback(loadVideo, { timeout: 1200 });
       } else {
         timerId = window.setTimeout(loadVideo, 400);
       }
@@ -65,7 +61,7 @@ export function LazyBackgroundVideo({
       observer.observe(video);
     } else {
       const afterPageLoad = () => {
-        loadTimerId = window.setTimeout(scheduleLoad, 2800);
+        loadTimerId = window.setTimeout(scheduleLoad, 900);
       };
       if (document.readyState === "complete") afterPageLoad();
       else window.addEventListener("load", afterPageLoad, { once: true });

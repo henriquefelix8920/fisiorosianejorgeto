@@ -10,7 +10,7 @@ export function useSiteAnimations() {
   const prefersReducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
-    if (prefersReducedMotion || window.matchMedia("(max-width: 767px)").matches) return;
+    if (prefersReducedMotion) return;
 
     const idleWindow = window as IdleWindow;
     let cancelled = false;
