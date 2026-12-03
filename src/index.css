@@ -25,7 +25,7 @@
     --ring: 161 100% 36%;
     --radius: 1.25rem;
     --font-body: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
-    --font-display: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+    --font-display: 'Lora', Georgia, serif;
 
     /* Tropical Energético: 60% gelo, 30% esmeralda, 10% tangerina */
     --color-aqua-25: #F8F9FA;
@@ -2166,16 +2166,16 @@ a.contact-card:hover {
 
 /* Hero headline: tipografia de alto impacto e entrada palavra a palavra */
 :root {
-  --font-hero: 'Sora', 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-hero: 'Lora', Georgia, serif;
 }
 
 .hero-title {
   max-width: 100%;
   font-family: var(--font-hero);
   font-size: clamp(3.1rem, 4.25vw, 4.35rem);
-  font-weight: 800;
-  letter-spacing: -0.065em;
-  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
   text-wrap: balance;
 }
 

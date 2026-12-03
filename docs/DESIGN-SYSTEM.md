@@ -16,10 +16,9 @@ Tons auxiliares são derivados da esmeralda e da tangerina para bordas, camadas,
 
 ## Tipografia
 
-- Sora: títulos do hero e chamadas de alto impacto.
-- Cormorant Garamond: títulos editoriais e títulos de cards.
-- DM Sans: corpo, navegação e interface.
-- Fontes carregadas do Google Fonts como na referência.
+- Lora (500, 600 e 700): todos os títulos, chamadas principais e títulos de cards, com presença editorial e acolhedora.
+- DM Sans (400, 500, 600 e 700): textos corridos, navegação, botões e interface.
+- As duas famílias são carregadas do Google Fonts; apenas DM Sans permanece pré-carregada como recurso de texto base.
 
 ## Componentes estruturais
 
