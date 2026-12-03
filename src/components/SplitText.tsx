@@ -22,7 +22,7 @@ export function SplitText({ as: Tag, children, id, className }: SplitTextProps) 
 
     if (
       !element ||
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
       return;
     }
