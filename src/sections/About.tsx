@@ -21,7 +21,7 @@ export function About() {
             <span className="orbit-ring ring-two" />
             <img
               className="about-portrait"
-              src="/903916396_18184255315433153_8109289160930395253_n.jpg"
+              src="/903916396_18184255315433153_8109289160930395253_n.jpg?v=20261203"
               width="1080"
               height="1080"
               alt="Rosiane Jorgeto"

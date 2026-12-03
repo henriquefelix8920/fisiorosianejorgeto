@@ -53,7 +53,7 @@ export function Hero({ reducedMotion }: { reducedMotion: boolean }) {
             <div className="ambient-orbit-caption">{copy.heroVisualCaption}</div>
             <LazyBackgroundVideo
               className="hero-background-video"
-              src="/HappyHorse%201.1_1795616853351.mp4"
+              src="/HappyHorse%201.1_1795616853351.mp4?v=20261203"
               reducedMotion={reducedMotion}
             />
             <div className="floating-card-stack" aria-label="Informações sobre o atendimento">

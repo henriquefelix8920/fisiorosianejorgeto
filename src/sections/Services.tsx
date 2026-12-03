@@ -11,7 +11,7 @@ export function Services({ reducedMotion }: { reducedMotion: boolean }) {
     <section id="atuacao" className="services-section section-panel panel-depth" data-panel="depth" aria-labelledby="services-title">
       <LazyBackgroundVideo
         className="services-background-video"
-        src="/HappyHorse%201.1_1796226040334.mp4"
+        src="/HappyHorse%201.1_1796226040334.mp4?v=20261203"
         reducedMotion={reducedMotion}
         loadWhenVisible
       />
