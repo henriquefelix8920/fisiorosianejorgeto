@@ -1,9 +1,4 @@
-import { useLayoutEffect, useRef, type ReactNode } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { SplitText as GsapSplitText } from "gsap/SplitText";
-
-gsap.registerPlugin(ScrollTrigger, GsapSplitText);
+import { useEffect, useRef, type ReactNode } from "react";
 
 type HeadingTag = "h2" | "h3";
 type SplitTextProps = {
@@ -13,45 +8,47 @@ type SplitTextProps = {
   className?: string;
 };
 
+type IdleWindow = Window & {
+  requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number;
+  cancelIdleCallback?: (id: number) => void;
+};
+
 export function SplitText({ as: Tag, children, id, className }: SplitTextProps) {
   const titleRef = useRef<HTMLHeadingElement>(null);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     const element = titleRef.current;
-    if (!element || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const idleWindow = window as IdleWindow;
 
-    const split = new GsapSplitText(element, {
-      type: "words",
-      wordsClass: "split-text-word",
-      reduceWhiteSpace: false,
-    });
+    if (
+      !element ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      window.matchMedia("(max-width: 767px)").matches
+    ) {
+      return;
+    }
 
-    const entrance = gsap.fromTo(
-      split.words,
-      { autoAlpha: 0, y: 26, filter: "blur(7px)" },
-      {
-        autoAlpha: 1,
-        y: 0,
-        filter: "blur(0px)",
-        duration: 0.78,
-        stagger: 0.055,
-        ease: "power3.out",
-        clearProps: "willChange",
-        scrollTrigger: {
-          trigger: element,
-          start: "top 88%",
-          once: true,
-          fastScrollEnd: true,
-        },
-      },
-    );
+    let cancelled = false;
+    let idleId: number | undefined;
+    let timeoutId: number | undefined;
+    let cleanup: (() => void) | undefined;
 
-    return () => {
-      entrance.scrollTrigger?.kill();
-      entrance.kill();
-      split.revert();
-    };
-  }, []);
+    const animateTitle = async () => {
+      try {
+        const [{ default: gsap }, { ScrollTrigger }, { SplitText: GsapSplitText }] = await Promise.all([
+          import("gsap"),
+          import("gsap/ScrollTrigger"),
+          import("gsap/SplitText"),
+        ]);
 
-  return <Tag ref={titleRef} id={id} className={className}>{children}</Tag>;
-}
+        if (cancelled) return;
+        gsap.registerPlugin(ScrollTrigger, GsapSplitText);
+
+        const split = new GsapSplitText(element, {
+          type: "words",
+          wordsClass: "split-text-word",
+          reduceWhiteSpace: false,
+        });
+
+        const entrance = gsap.fromTo(
+    ¶»§q«^
