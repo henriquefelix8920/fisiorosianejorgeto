@@ -21,7 +21,7 @@ export default function Home() {
       <main id="conteudo" tabIndex={-1}>
         <Hero reducedMotion={prefersReducedMotion} />
         <PainSection />
-        <Services />
+        <Services reducedMotion={prefersReducedMotion} />
         <About />
         <Method />
         <Faq />

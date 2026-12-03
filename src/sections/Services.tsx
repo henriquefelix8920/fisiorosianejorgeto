@@ -5,10 +5,21 @@ import { contact, copy, services } from "@/data/content";
 
 const serviceIcons = [Activity, Sparkles];
 
-export function Services() {
+export function Services({ reducedMotion }: { reducedMotion: boolean }) {
   return (
     <section id="atuacao" className="services-section section-panel panel-depth" data-panel="depth" aria-labelledby="services-title">
-      <div className="section-container">
+      <video
+        className="services-background-video"
+        src="/HappyHorse%201.1_1796226040334.mp4"
+        autoPlay={!reducedMotion}
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-hidden="true"
+      />
+      <div className="services-background-overlay" aria-hidden="true" />
+      <div className="section-container services-content">
         <div className="services-heading" data-reveal>
           <div>
             <p className="eyebrow">{copy.servicesEyebrow}</p>
