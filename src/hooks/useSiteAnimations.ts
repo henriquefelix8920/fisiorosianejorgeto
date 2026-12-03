@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { usePrefersReducedMotion } from "./usePrefersReducedMotion";
 
-const MOTION_TARGETS = "[data-site-header], [data-reveal], [data-stagger], [data-title-reveal]";
+const MOTION_TARGETS = "[data-reveal], [data-stagger], [data-title-reveal]";
 
 export function useSiteAnimations() {
   const prefersReducedMotion = usePrefersReducedMotion();

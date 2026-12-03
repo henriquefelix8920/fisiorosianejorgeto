@@ -271,7 +271,7 @@ p {
 }
 
 .site-header {
-  position: fixed;
+  position: absolute;
   top: 18px;
   left: 50%;
   z-index: 60;

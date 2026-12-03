@@ -50,7 +50,7 @@ export function Header() {
   }, [menuOpen]);
 
   return (
-    <header className="site-header" data-site-header>
+    <header className="site-header">
       <a className="brand" href="#inicio">
         <Logo />
       </a>
